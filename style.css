@@ -1,0 +1,41 @@
+table,tr,th,td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    margin: 5px;
+}
+#lefa{
+    color: white;
+    background: blue;
+    border: none;
+}
+.l1{border: 2px solid black;
+    margin: 10px;
+padding: 10px;
+}
+p{
+    color: brown;
+}
+.completed{
+    background-color: rgb(3, 121, 3);
+    color: white;
+    border: none;
+}
+.d1{
+    background-color:blue;
+    color: white;
+    border: none;
+}
+.del{
+    background-color: red;
+    color: white;
+    border: none;
+}
+.div1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    text-align: center;
+}
